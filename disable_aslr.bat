@@ -13,7 +13,8 @@ set errcode=%ERRORLEVEL%
 del "%~dp0cygwin1-nodb.dll"
 if %errcode% NEQ 0 (
     @echo ***
-    @echo *** Error disabling ASLR on %MYCYG%\bin\cygwin1.dll ***
+    @echo *** Error disabling ASLR on %MYCYG%\bin\cygwin1.dll
+    @echo *** It might be you need to run this command as an administrator
     @echo ***
     exit /b %errcode%
 )
